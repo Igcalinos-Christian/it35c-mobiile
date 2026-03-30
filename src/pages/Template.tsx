@@ -7,7 +7,7 @@ const Home: React.FC = () => {
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Akoang mobayl ap</IonTitle>
+          <IonTitle>Naa ka sa page 1</IonTitle>
         </IonToolbar>
       </IonHeader>
 
