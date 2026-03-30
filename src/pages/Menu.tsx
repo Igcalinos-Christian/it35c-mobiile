@@ -1,13 +1,13 @@
 import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar, IonButton, IonModal, IonButtons } from '@ionic/react';
 import ExploreContainer from '../components/ExploreContainer';
-import './Template.css';
+import './Menu.css';
 
 const Home: React.FC = () => {
   return (
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Naa ka sa page 1</IonTitle>
+          <IonTitle>Naa ka sa Menu Page</IonTitle>
         </IonToolbar>
       </IonHeader>
 
