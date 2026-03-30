@@ -1,23 +1,15 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar, IonButton, IonModal, IonButtons } from '@ionic/react';
-import ExploreContainer from '../components/ExploreContainer';
-import './Menu.css';
+import {IonContent, IonHeader, IonPage, IonTitle, IonToolbar, IonButton} from '@ionic/react';
 
-const Home: React.FC = () => {
+const Menu: React.FC = () => {
   return (
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Naa ka sa Menu Page</IonTitle>
+          <IonTitle>This is the Menu Page</IonTitle>
         </IonToolbar>
       </IonHeader>
-
-      <IonContent className="ion-padding">
-       
-        <ExploreContainer />
-
-      </IonContent>
     </IonPage>
   );
 };
 
-export default Home;
+export default Menu;

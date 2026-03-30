@@ -1,23 +1,28 @@
-import { IonContent, IonHeader, IonPage, IonTitle, IonToolbar} from '@ionic/react';
-import ExploreContainer from '../components/ExploreContainer';
-import './Login.css';
+import { IonHeader, IonPage, IonTitle, IonToolbar, useIonRouter, IonContent, IonButton} from '@ionic/react';
 
-const Home: React.FC = () => {
+const Login: React.FC = () => {
+  const navigation = useIonRouter();
+  
+  const doLogin = () =>{
+    navigation.push('/app', 'forward', 'replace');
+  }
+
   return (
     <IonPage>
       <IonHeader>
         <IonToolbar>
-          <IonTitle>Naa ka sa Login Page</IonTitle>
-        </IonToolbar>
+          <IonTitle><h1> is the Login Page </h1></IonTitle>
+        </IonToolbar>   
       </IonHeader>
 
-      <IonContent className="ion-padding">
-       
-        <ExploreContainer />
-
-      </IonContent>
+          <IonContent className="ion-padding">
+            <IonButton expand='full' onClick={()=> doLogin()}>
+            Login
+            </IonButton>
+            
+          </IonContent>
     </IonPage>
   );
 };
 
-export default Home;
+export default Login;
