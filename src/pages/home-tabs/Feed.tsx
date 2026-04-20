@@ -1,6 +1,15 @@
-import { IonButtons, IonContent, IonHeader, IonMenuButton, IonPage, IonTitle, IonToolbar} from '@ionic/react';
+import { IonButtons, IonContent, IonHeader, IonItem, IonLabel, IonList, IonMenuButton, IonPage, IonTitle, IonToolbar} from '@ionic/react';
 
 const Feed: React.FC = () => {
+
+  const games =[
+    {name:'Pokemon Yellow'},
+    {name:'Mega Man X'},
+    {name:'The Legend of  Zelda'},
+    {name:'Pac-man'},
+    {name:'Super Mario World'},
+  ]
+
   return (
     <IonPage>
       <IonHeader>
