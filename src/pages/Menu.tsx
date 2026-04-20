@@ -10,9 +10,7 @@ const Menu: React.FC = () => {
   const path=[
     {name:'Home', url:'/app/home', icon:homeOutline},
     {name:'Page1', url:'/app/page1', icon:settingsOutline},
-    {name:'Page2', url:'/app/page2', icon:informationOutline
-
-    }
+    {name:'Page2', url:'/app/page2', icon:informationOutline}
   ]
 
   return (
@@ -53,7 +51,6 @@ const Menu: React.FC = () => {
                 <Route exact path="/app">
                     <Redirect to="/app/home" />
                 </Route>
-
                 <Route exact path="/app/page1" component={Page1} />
                 <Route exact path="/app/page2" component={Page2} />
             </IonRouterOutlet>
